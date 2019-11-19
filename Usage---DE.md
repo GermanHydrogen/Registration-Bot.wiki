@@ -78,4 +78,4 @@ Befehl | Argument | Beschreibung
 
 
 ### Automatismen
-Sind alle Plätze des Events belegt, legt der Bot automatisch 10% Reserveslots an. Werden dann wieder Plätze frei, rückt der Bot in die Reserve eingetragene Nutzer nach.
+Sind alle Plätze des Events belegt, legt der Bot automatisch 10% Reserveslots an. Werden dann wieder Plätze frei, rückt der Bot, in die Reserve eingetragene Nutzer nach.
