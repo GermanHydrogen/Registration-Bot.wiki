@@ -30,7 +30,7 @@ Zum Initialisieren des Bots !create ausführen.
 
 ## Managment
 ### Aufbau einer Slotliste aus der Sicht des Bots
-![](/Bsp.png)
+<img src="https://github.com/GermanHydrogen/Registration-Bot/blob/master/Bsp.png" width="650" >
 
 Der Bot sieht die Slotliste als Liste von Gruppen mit den Eigenschaften:
 
