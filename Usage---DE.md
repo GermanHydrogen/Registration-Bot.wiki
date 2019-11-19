@@ -30,7 +30,7 @@ Zum Initialisieren des Bots !create ausführen.
 
 ## Managment
 ### Aufbau einer Slotliste aus der Sicht des Bots
-![](Bsp.png)
+![](/Bsp.png)
 
 Der Bot sieht die Slotliste als Liste von Gruppen mit den Eigenschaften:
 
