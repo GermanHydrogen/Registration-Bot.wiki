@@ -49,7 +49,7 @@ Befehl | Argument | Beschreibung
 !addgroup | [first slot] [last slot] [Name] | Fügt eine Gruppe mit Slots hinzu
 !delgroup | [name] | Löscht den angegebenen Slot
 
-**Anmerkung zu Add** Man kann die Reserveslots ignorieren; der Bot verschiebt diese gegebenenfalls.<br>
+**Anmerkung zu Add**: Man kann die Reserveslots ignorieren; der Bot verschiebt diese gegebenenfalls.<br>
 **Anmerkung zu Delete**: Statt dem Namen, kann auch der Index der Gruppe verwendet werden (Der Bot beginnt bei 0 zu zählen!)
 
 
@@ -63,7 +63,7 @@ Befehl | Argument | Beschreibung
 !delslot | [Nummer] | Löscht den angegebenen Slot
 !editslot | [Nummer] [Beschreibung] | Ändert die Beschreibung des Slots
 
-**Anmerkung zu Add** Statt dem Namen, kann auch der Index der Gruppe verwendet werden (Der Bot beginnt bei 0 zu zählen!)
+**Anmerkung zu Add**: Statt dem Namen, kann auch der Index der Gruppe verwendet werden (Der Bot beginnt bei 0 zu zählen!)
 
 
 
