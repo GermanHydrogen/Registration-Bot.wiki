@@ -78,3 +78,10 @@ Befehl | Argument | Beschreibung
 
 ### Automatismen
 Sind alle Plätze des Events belegt, legt der Bot automatisch 10% Reserveslots an. Werden dann wieder Plätze frei, rückt der Bot, in die Reserve eingetragene Nutzer nach.
+
+### Import von Slotlisten / Kampagnen
+Für zwei ähnliche Events (z.B. Kampagne) können, wenn die Slotlisten gleich sind, Nutzer übernommen werden.<br><br>
+Dazu muss der Befehl: !campaign [event] bei dem nachfolgendem Event, dessen Slotliste schon initialisiert wurde, ausgeführt werden. Im Argument wird das Event angegeben, aus dem die Nutzer importiert werden sollen, wobei der Name des Events oder die ID verwendet werden kann.<br>
+Nach Ausführen erhalten alle Teilnehmer (Reserve-Slots werden ignoriert) aus dem importierten Event eine Nachricht, sodass sie 2 Tage Zeit haben, um zu- oder abzusagen; dies geschieht über die Discord-Reaktionen. <br>
+Während dieser Zeit werden die Slots, wo sich die Nutzer noch nicht entschieden haben geblockt; bei Zusage werden sie automatisch eingetragen, bei Absage wird der Slot wieder freigegeben. Sollte ein Teilnehmer sich bis zum Auslaufen der Zeit nicht entschieden haben, wird er automatisch ausgetragen.<br><br>
+**Wichtig**: Die Slotliste in welche importiert werden soll, muss die gleichen Slots (Slot-Nummern) besitzten, wie die, aus der importiert wird. Darüber hinaus kann erstere auch mehr Slots besitzen.
