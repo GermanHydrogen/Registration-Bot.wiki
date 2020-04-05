@@ -21,7 +21,14 @@ Hammer Squad
 #03 Squadleader -
 #04 Fireteamlead -
 ```
-
+### Discord Zeichenlimit
+Der Bot unterstützt die Aufteilung der Slotliste
+in mehrere Teil-Nachrichten, um das 2000 Zeichenlimit zu umgehen.
+Dazu muss jede Teil-Slotliste mit "Slotliste" beginnen. <br>
+Der Slotbot teilt die Slotliste dann eigenständig auf, wobei dieser die vorraussichtliche Länge
+der Slots beachtet, also die Länge der Slotliste, wenn diese mit Anmeldungen gefüllt wurde.
+<br><br>
+**Hinweis I:** Die Länge der einzelnen Slotgruppen (Absätze) sollte deutlich kleiner als 2000 Zeichen sein.
 ### Abschließend
 
 Zum Initialisieren des Bots !create ausführen.
