@@ -2,6 +2,7 @@
 ### Channel
 
 - Channelname: [Datum]-[Bezeichner] (z.B 2019-10-15-arma3)
+- Enhält Nachricht mit `Eventstart: [Zeit]` im Zeitformat [hh:mm]
 
 ### Slotliste
 - Beginnt mit "Slotliste"
