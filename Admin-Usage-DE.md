@@ -53,7 +53,7 @@ Freitext wird als Gruppe ohne Slots interpretiert, dieser kann jedoch nicht nach
 
 Befehl | Argument | Beschreibung
 --- | --- | ---
-!addgroup | [Nummber] [Name] | Fügt eine Gruppe mit Slots hinzu
+!addgroup | [Nummer] [Name] | Fügt eine Gruppe mit Slots hinzu
 !delgroup | [Name] | Löscht den angegebenen Slot
 
 **Anmerkung zu Add**: Man kann die Reserveslots ignorieren; der Bot verschiebt diese gegebenenfalls.<br>
