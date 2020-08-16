@@ -11,6 +11,7 @@
 - Das "-" am Ende ist wichtig
 - Zwischen den Slots kann ebenfalls noch Text - wie Gruppennamen - stehen
 
+
 #### Beispiel
 ```
 Slotliste
@@ -30,10 +31,25 @@ Der Slotbot teilt die Slotliste dann eigenständig auf, wobei dieser die vorraus
 der Slots beachtet, also die Länge der Slotliste, wenn diese mit Anmeldungen gefüllt wurde.
 <br><br>
 **Hinweis I:** Die Länge der einzelnen Slotgruppen (Absätze) sollte deutlich kleiner als 2000 Zeichen sein.
+
 ### Abschließend
 
-Zum Initialisieren des Bots !create ausführen.
+Zum Initialisieren des Bots `!create` ausführen.
 
+### Automatische Slotnummer-Generation
+
+Wird `!create` ohne Argument aufgerufen, werden Slots mit der Nummer 0 (und alle Variationen, also auch 00, 000, ...)
+automatisch versucht der "richtigen" Slotnummer zuzuordnen. Somit können die Nummern für die Slots vollständig
+automatisch generiert werden.
+<br><br>
+Möchte man explizit die Slotnummer 0 verwendet, muss `!create manuel` aufgerufen werden!
+
+**Hinweis:**
+```
+#00 CO -
+#01 XO -
+```
+Dies würde zu einem Konflikt führen, da dem erstem Slot die Nummer 01 zugeornet wird.
 
 ## Managment
 ### Aufbau einer Slotliste aus der Sicht des Bots
