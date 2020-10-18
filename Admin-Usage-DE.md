@@ -65,6 +65,12 @@ Hierbei sind Überschriften optional, wie in Gruppe 1 im Bsp. <br>
 Freitext wird als Gruppe ohne Slots interpretiert, dieser kann jedoch nicht nachträglich hinzugefügt werden.
 
 ### Slotliste bearbeiten
+#### Sperren
+Befehl: !toggleLock
+Sperrt/Entsperrt die Slotliste, wodurch Nutzer dem Event nicht mehr beitreten können, aber die Slotliste noch einsehen können.
+
+**Hinweis:** Nutzer können trotzdem via Kampagnen-Anfrage beitreten.
+
 #### Gruppen
 
 Befehl | Argument | Beschreibung
