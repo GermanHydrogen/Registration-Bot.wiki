@@ -71,6 +71,8 @@ Sperrt/Entsperrt die Slotliste, wodurch Nutzer dem Event nicht mehr beitreten k√
 
 **Hinweis:** Nutzer k√∂nnen trotzdem via Kampagnen-Anfrage beitreten.
 
+-------
+
 #### Gruppen
 
 Befehl | Argument | Beschreibung
