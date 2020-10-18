@@ -66,7 +66,7 @@ Freitext wird als Gruppe ohne Slots interpretiert, dieser kann jedoch nicht nach
 
 ### Slotliste bearbeiten
 #### Sperren
-Befehl: !toggleLock
+Befehl: `!toggleLock`
 Sperrt/Entsperrt die Slotliste, wodurch Nutzer dem Event nicht mehr beitreten können, aber die Slotliste noch einsehen können.
 
 **Hinweis:** Nutzer können trotzdem via Kampagnen-Anfrage beitreten.
