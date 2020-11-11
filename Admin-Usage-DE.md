@@ -105,7 +105,7 @@ Befehl | Argument | Beschreibung
 Befehl | Argument | Beschreibung
 --- | --- | ---
 !forceslot |[Slot] [Name] | Trägt einen Nutzer in den Slot ein
-!forceunslot | [Name] | Trägt den Nutzer aus
+!forceunslot | [opt] [arg] | Trägt einen Nutzer aus oder macht den angegebenen Slot frei, je nach Option (--user oder --slot)
 
 
 ### Automatismen
