@@ -9,6 +9,14 @@ abgemeldet werden.
 
 **Hinweis:** Nutzer, welche in der Reserve angemeldet sind, werden automatisch nachgezogen, sollte ein anderer Slot frei werden.
 
+## Kennzeichnungen
+
+Es ist möglich, wenn man bereits angemeldet ist, sich zusätzlich mit einer bestimmten Emoji zu kenntzeichnen.
+Je nach Servereinstellung ist es zum Beispiel möglich sich als Streamer zu markieren, wobei dann das Twitch Logo hinter
+dem Nutzernamen in der Slotliste dargestellt wird.
+
+Diese Markierungen kann man mit `!mark [Bezeichnung]` erhalten werden und wieder mit `!unmark [Bezeichnung]` abgelegt werden.
+
 ## Slots tauschen
 
 Ist man bereits an einem Event angemeldet, ist es möglich mit einem anderen Nutzer den Slot zu tauschen.
