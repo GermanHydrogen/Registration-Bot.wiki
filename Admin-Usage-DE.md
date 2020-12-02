@@ -94,7 +94,7 @@ Befehl | Argument | Beschreibung
 !delslot | [Nummer] | Löscht den angegebenen Slot
 !editslot | [Nummer] [Beschreibung] | Ändert die Beschreibung des Slots
 
-**Anmerkung zu Add**: Statt dem Namen, kann auch der Index der Gruppe verwendet werden (Der Bot beginnt bei 0 zu zählen!)
+**Anmerkung zu Add**: Falls der Gruppenname ein Leerzeichen enthält, muss der Index der Gruppe verwendet werden (Der Bot beginnt bei 0 zu zählen!)
 
 
 
