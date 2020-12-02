@@ -77,7 +77,7 @@ Sperrt/Entsperrt die Slotliste, wodurch Nutzer dem Event nicht mehr beitreten k�
 
 Befehl | Argument | Beschreibung
 --- | --- | ---
-!addgroup | [Nummer] [Name] | Fügt eine Gruppe hinzu
+!addgroup | [Index] [Name] | Fügt eine Gruppe hinzu
 !delgroup | [Name] | Löscht die angegebenen Gruppe
 
 **Anmerkung zu Add**: Man kann die Reserveslots ignorieren; der Bot verschiebt diese gegebenenfalls.<br>
