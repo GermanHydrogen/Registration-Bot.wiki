@@ -113,7 +113,7 @@ Befehl | Argument | Beschreibung
 
 Befehl | Argument | Beschreibung
 --- | --- | ---
-!update |[args] | Aktualisiert die Eventzeit und Datum, und benachrichtigt die eingetrangen User (bzw. nicht mit --suppress)
+!update |[args] | Aktualisiert die Eventzeit und Datum, und benachrichtigt die eingetragenen User (bzw. nicht mit --suppress)
 
 
 ### Automatismen
