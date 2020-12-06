@@ -107,6 +107,14 @@ Befehl | Argument | Beschreibung
 !forceslot |[Slot] [Name] | Trägt einen Nutzer in den Slot ein
 !forceunslot | [opt] [arg] | Trägt einen Nutzer aus oder macht den angegebenen Slot frei, je nach Option (--user oder --slot)
 
+-------
+
+##### Datum und Zeit
+
+Befehl | Argument | Beschreibung
+--- | --- | ---
+!update |[args] | Aktualisiert die Eventzeit und Datum, und benachrichtigt die eingetrangen User (bzw. nicht mit --suppress)
+
 
 ### Automatismen
 Sind alle Plätze des Events belegt, legt der Bot automatisch 10% Reserveslots an. Werden dann wieder Plätze frei, rückt der Bot, in die Reserve eingetragene Nutzer nach.
