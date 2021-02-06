@@ -5,7 +5,7 @@
 - Enhält Nachricht mit `Eventstart: [Zeit]` im Zeitformat [hh:mm]
 
 ### Slotliste
-- Beginnt mit "Slotliste"
+- Beginnt mit ">Slotliste<"
 - Jeder Slot nimmt eine Zeile ein
 - Ein Slot ist aufgebaut aus #[Nummer] [Beschreibung] -
 - Das "-" am Ende ist wichtig
@@ -14,7 +14,7 @@
 
 #### Beispiel
 ```
-Slotliste
+>Slotliste<
 
 #01 CO - 
 #02 XO - 
