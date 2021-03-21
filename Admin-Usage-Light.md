@@ -1,6 +1,6 @@
 ## Installing
 If you want to host your own version of the bot, please refer to the install guide. <br>
-Else you can invite the bot via: [Discord Invite](https://discord.com/api/oauth2/authorize?client_id=823277525525594162&permissions=75776&scope=bot)
+Else you can invite the bot via: [Discord Invite](https://discord.com/api/oauth2/authorize?client_id=823277525525594162&permissions=268511232&scope=bot)
 
 ### Bot Permissions
 In all event channels the bot should has the permissions:
@@ -8,6 +8,7 @@ In all event channels the bot should has the permissions:
 - Read Messages
 - Read Message History
 - Manage Messages
+- Manage Roles
 
 ### Configuration
 After the bot joined, only users with the admin permission can configure the bot.
