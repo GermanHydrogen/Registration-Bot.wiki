@@ -1,6 +1,6 @@
 ## Installing
 If you want to host your own version of the bot, please refer to the install guide. <br>
-Else you can invite the bot via: [Discord Invite](https://discord.com/api/oauth2/authorize?client_id=633726371138502685&permissions=75776&scope=bot)
+Else you can invite the bot via: [Discord Invite](https://discord.com/api/oauth2/authorize?client_id=823277525525594162&permissions=75776&scope=bot)
 
 ### Bot Permissions
 In all event channels the bot should has the permissions:
