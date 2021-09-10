@@ -111,4 +111,5 @@ forceUnslot | [user name]                         | Withdraws a given user from 
 Command     | Arguments                 | Description
 ---         | ---                       | --- |
 addGroup    | [index] [title]           | Adds a new slot-group. The index argument, defines where the slot-group is placed in the order of the existing slot-groups (counting from 0)
+editGroup   | [group] [new title]       | Edits a slot-group name identified by its name or index (counting from 0). A new line in the name can be added with \n.
 delGroup    | [group]                   | Deletes a slot-group identified by its name or index (counting from 0). All slots of the slot-group are also deleted
